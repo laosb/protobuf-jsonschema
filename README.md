@@ -3,6 +3,10 @@
 Compiles [Protocol Buffer IDL](https://developers.google.com/protocol-buffers/docs/proto3)
 to [JSON Schema](http://json-schema.org) definitions.
 
+> **Fork of [protobuf-jsonschema](https://github.com/devongovett/protobuf-jsonschema)**
+>
+> This is a modernized version of the original library, with updated dependencies, rewritten in modern ES2020 syntax and is ESM only. Credits to [devongovett](https://github.com/devongovett) for the original library.
+
 ## Usage
 
 You can use `protobuf-jsonschema` as a command line tool, or as a function in node.
